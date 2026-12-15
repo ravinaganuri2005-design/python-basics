@@ -109,3 +109,36 @@ for i in names:
         frequency[i]= 1
 print(frequency)
 
+
+
+#fibonacci number using for loop
+def fibonacci_for_loop(n):
+    first = 0
+    second =1
+    for i in range(n):
+        print(first,end =" ")
+        next_num = first + second
+        first = second
+        second = next_num
+result4 = fibonacci_for_loop(5)
+
+
+#TC o(n)
+#SC o(1)
+
+#print fibonacci using while loop
+
+def fibonacci_while_loop(n):
+    first = 0
+    second =1
+    i =0
+    while i < n:
+        print(first,end =" ")
+        next_num = first +second
+        first = second
+        second = next_num
+        i = i+1
+fibonacci_while_loop(5)
+
+#TC is o(n)
+# SC is o(1)
