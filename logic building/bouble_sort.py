@@ -1,6 +1,6 @@
 #bouble sort technique
 def bobble_sort():
-    arr = [5,3,1,8,7]
+    arr = [5,3,1,8,7,10,2]
     for i in range(len(arr)):
         for j in range(len(arr) -i -1):
             if arr[j] > arr[j+1]:
