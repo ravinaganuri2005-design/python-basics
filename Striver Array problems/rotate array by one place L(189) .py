@@ -16,3 +16,24 @@ n = len(nums)
 result5 = brute_rotate_array(nums,k)
 print("brute force aproach rotate array ",nums)
 
+
+# Optimal solution 
+#time >> o(n)
+#space >> o(1)
+def optimal_rotate(nums:list, k :int):
+    n = len(nums)
+    k = k % n
+
+    def optimal_reverse(start,end):
+        while start < end:
+            nums[start],nums[end] = nums[end],nums[start]
+            start = start +1
+            end = end -1
+
+    optimal_reverse(0,n-1)
+    optimal_reverse(0, k-1)
+    optimal_reverse(k,n-1)
+nums = [1,2,3,4,5,6]
+k = 2
+optimal_rotate(nums,k)
+print("optimal aproach to rotate array ",nums)
