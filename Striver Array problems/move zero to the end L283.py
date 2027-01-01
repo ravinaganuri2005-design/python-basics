@@ -18,3 +18,28 @@ def brute_move_zero(nums):
 nums = [1,0,3,0,2,0,6,0]
 reuslt6 = brute_move_zero(nums)
 print("brute force solution for move zero to the end ",reuslt6)
+
+
+
+#Optimal solution
+#TC >> o(n)
+#SC >> o(1)
+def optimal_move_zero(arr):
+    j = -1
+    n = len(arr)
+    for i in range(n):
+        if arr[i] == 0:
+            j = i
+        break
+     # If there is no zero, the array is already in the right form.
+    if j == -1:
+        return arr
+    for i in range(j+1,n):
+        if arr[i] != 0:
+            arr[i],arr[j] = arr[j], arr[i]
+            j = j+1
+    return arr
+arr = [1,2,3]
+result7 = optimal_move_zero(arr)
+print("optimal solution fo move zero to the end ",result7)
+
